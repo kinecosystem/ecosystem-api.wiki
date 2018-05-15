@@ -1,38 +1,24 @@
-# Digital Service On Boarding
-
-
 # Admin Site / Manual On-Boarding
 
 New DS added by partnership team.
 
 DS should receive the following from Ecosystem team:
-
-
-
 *   **app_id** - used internally by the SDK to colour transactions (later KRE)
 *   **iss** (JWT issuer) - used by DS inside JWT it creates for native flows (same as app_id)
 *   **Kin JWT signing keys** - used by DS to verify Kin JWTs
 
 Optionally - for fast integration and small scale testing (non JWT):
-
-
-
 *   **api_key** - a randomly generated string uniquely identifying the DS
 *   **whitelist** of user ids or **limit** of number of users that can register
 
 Ecosystem team should receive the following from DS:
-
-
-
 *   **DS JWT signing keys** - used by Kin to verify DS JWTs
-
 
 # Register
 
-
 ## Configuration
 
-Which registration modes should be open - JWT, whitelist, both.
+Which registration modes should be open? - JWT, whitelist, both.
 
 
 ## With whitelist (API_KEY)
@@ -48,12 +34,7 @@ To use JWT register, the DS server has to implement a JWT signing service (examp
 
 The JWT service will sign register JWT and pass it to the client, which will pass it into the SDK.
 
-
-# 
-
-
 # Create a DS Wallet
-
 **_Not available yet_**
 
 Through the admin site, the DS can create a wallet. The private key will be stored in a secure manner on Kin marketplace internally.
@@ -64,7 +45,6 @@ This same functionality can be used to withdraw the daily KRE reward.
 
 
 # Marketplace Offers
-
 **_Not available yet_**
 
 There are predefined offers (dunkin donuts, and blackhawk coupons) that can be chosen from - the wallet addresses can't be changed.
@@ -75,7 +55,6 @@ The DS, will enter all information into a form (similar to Noa's CSV) and publis
 
 
 # Native Offers
-
 
 ## Configuration
 
@@ -117,7 +96,6 @@ Similar to native spend, without predefining, the DS needs to encode the require
 
 
 ## Predefined Native Offers
-
 **_Not available yet_**
 
 If a DS wants us to manage caps for a specific offer, or reduce the amount of data in the JWT payload, he can choose to use a predefined native offer.
